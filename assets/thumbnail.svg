@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#13284f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+
+  <!-- signal waves around a timer -->
+  <g fill="none" stroke="#4ea1ff" stroke-width="14" stroke-linecap="round">
+    <circle cx="260" cy="256" r="88" stroke="#ffffff"/>
+    <path d="M260 204v52l40 28" stroke="#ffffff"/>
+    <path d="M240 140h40M260 142v24" stroke="#ffffff"/>
+    <path d="M126 188a150 150 0 0 0 0 136M394 188a150 150 0 0 1 0 136"/>
+    <path d="M84 152a205 205 0 0 0 0 208M436 152a205 205 0 0 1 0 208" opacity="0.45"/>
+  </g>
+
+  <g font-family="Noto Sans, DejaVu Sans, sans-serif" fill="#ffffff">
+    <text x="520" y="230" font-size="92" font-weight="700">bluetooth</text>
+    <text x="522" y="296" font-size="34" fill="#a9c4ee">Tune BLE timeouts on Linux</text>
+    <text x="522" y="346" font-size="34" fill="#a9c4ee">Stop and start BlueZ. Written in Rust.</text>
+  </g>
+
+  <rect x="80" y="448" width="1120" height="112" rx="18" fill="#050914" stroke="#2b4a80" stroke-width="2"/>
+  <text x="120" y="516" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="32" fill="#e8efff"><tspan fill="#5fd38d">$</tspan> sudo bluetooth timeout AA:BB:CC:DD:EE:FF 5000</text>
+</svg>
